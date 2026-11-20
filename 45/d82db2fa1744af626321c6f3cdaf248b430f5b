@@ -1,0 +1,83 @@
+.github/workflows/e2e-managed.yml
+  s_e19f48085ba6d2::t_4dea5c2b19700a 135,233,322
+.github/workflows/helm.yml
+  s_e19f48085ba6d2::t_73dd556225227f 128
+.github/workflows/publish.yml
+  s_e19f48085ba6d2::t_65b529a07aaa4e 88
+.github/workflows/release.yml
+  s_e19f48085ba6d2::t_d673e4854f3b22 143
+Dockerfile
+  s_e19f48085ba6d2::t_10a81a08b72335 2
+Dockerfile.standalone
+  s_e19f48085ba6d2::t_8a253920911c06 3-4,17
+README.md
+  s_e19f48085ba6d2::t_edd1eff29cbf2a 76-77
+deploy/charts/external-secrets/README.md
+  s_e19f48085ba6d2::t_e7702b78204eab 138
+deploy/charts/external-secrets/values.yaml
+  s_e19f48085ba6d2::t_f3dcb979683867 182
+docs/guides/datafrom-rewrite.md
+  s_e19f48085ba6d2::t_cebaa2cb7dc769 38
+docs/guides/disable-cluster-features.md
+  s_e19f48085ba6d2::t_7bf3f491f99e0b 29-33,42,44,46,49-55,58,60-64,66
+docs/guides/pushsecret-datato.md
+  s_e19f48085ba6d2::t_c1de571fa6fca5 408
+docs/provider/infisical.md
+  s_e19f48085ba6d2::t_b8f81a88f929f4 645,655
+docs/snippets/infisical-filtered-secrets.yaml
+  s_e19f48085ba6d2::t_5a421fcee21cde 23-28
+e2e/Dockerfile
+  s_e19f48085ba6d2::t_b079144b2b2368 1-2
+e2e/framework/addon/infisical.go
+  s_e19f48085ba6d2::t_ea66590a331e66 375-380
+e2e/suites/provider/cases/infisical/infisical.go
+  s_e19f48085ba6d2::t_2ebd822cd85e3e 37-41,66-69,119-143
+e2e/suites/provider/cases/infisical/provider.go
+  s_e19f48085ba6d2::t_997ed9f907f68d 21-22,52-54,67-68,79,90-102,108-159
+go.mod
+  s_e19f48085ba6d2::t_b778c7f3654077 5
+hack/api-docs/requirements.in
+  s_e19f48085ba6d2::t_e224a983c48211 5
+hack/api-docs/requirements.txt
+  s_e19f48085ba6d2::t_47fc6132749c09 309-311
+pkg/controllers/pushsecret/pushsecret_controller.go
+  s_e19f48085ba6d2::t_98dd73b4e601fb 1222-1223,1232,1244-1246
+pkg/controllers/pushsecret/pushsecret_controller_test.go
+  s_e19f48085ba6d2::t_23c9dfbf7625e1 2869-2889
+providers/v1/beyondtrust/provider.go
+  s_e19f48085ba6d2::t_6d9d5a90e94457 86,91-108,129-169,414,435,572
+providers/v1/beyondtrust/provider_test.go
+  s_e19f48085ba6d2::t_a55606d9b5124c 930-969
+providers/v1/infisical/client.go
+  s_e19f48085ba6d2::t_13d53e16c51ecb 21,28,33,42,47-50,157-166,168-171,188,195-233,236-237,239-243,245-246,248-251,254
+providers/v1/infisical/client_test.go
+  s_e19f48085ba6d2::t_7c8c35c0ef9500 255-290,294-364
+providers/v1/webhook/pkg/webhook/webhook.go
+  s_e19f48085ba6d2::t_73c71a8186d21b 477-478,488-489,492
+providers/v1/webhook/pkg/webhook/webhook_security_test.go
+  s_e19f48085ba6d2::t_5cd2620de158a0 153-164
+runtime/esutils/utils.go
+  s_e19f48085ba6d2::t_9300a20674b157 205,207-210,216-244,254,260-262
+runtime/esutils/utils_test.go
+  s_e19f48085ba6d2::t_5208e0009d4b10 23,25-26,642-694
+tilt.debug.dockerfile
+  s_e19f48085ba6d2::t_e97c4478b1eb45 1-2
+tilt.dockerfile
+  s_e19f48085ba6d2::t_d59e9d78d6505a 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "45d82db2fa1744af626321c6f3cdaf248b430f5b",
+  "prompts": {},
+  "sessions": {
+    "s_e19f48085ba6d2": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_e19f48085ba6d2",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}
