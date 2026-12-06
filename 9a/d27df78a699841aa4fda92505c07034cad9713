@@ -1,0 +1,19 @@
+pkg/controllers/pushsecret/pushsecret_controller_metadata_test.go
+  s_816fdc063618fd::t_0dafe5e88e4fa8 144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9ad27df78a699841aa4fda92505c07034cad9713",
+  "prompts": {},
+  "sessions": {
+    "s_816fdc063618fd": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_816fdc063618fd",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}
