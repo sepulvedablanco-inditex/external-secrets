@@ -1,0 +1,39 @@
+docs/api/generator/webhook.md
+  s_4905ddc50a0da2::t_2ee8823fca34b3 16-17,24
+docs/provider/webhook.md
+  s_4905ddc50a0da2::t_5d5f5d977897df 189-190,195-197,207
+pkg/controllers/externalsecret/externalsecret_controller_secret.go
+  s_4905ddc50a0da2::t_bb616d2fb9cdc9 45
+pkg/controllers/externalsecret/externalsecret_controller_secret_test.go
+  s_4905ddc50a0da2::t_73d3b1659d31ad 56,71,114-115,129
+pkg/controllers/pushsecret/pushsecret_controller.go
+  s_4905ddc50a0da2::t_559128333c27cf 204
+pkg/controllers/pushsecret/pushsecret_controller_metadata_test.go
+  s_4905ddc50a0da2::t_6d374297fd89fd 62,92
+providers/v1/webhook/pkg/webhook/webhook.go
+  s_4905ddc50a0da2::t_6db825f81f4292 164,169
+providers/v1/webhook/pkg/webhook/webhook_metadata_test.go
+  s_4905ddc50a0da2::t_97b8e89416300f 43,50,55-56,60,62,65-66,70,88,100,129-135,138,141,147,150,155,157,162-164,170,176,187-188,219,226,250
+providers/v1/webhook/webhook_test.go
+  s_4905ddc50a0da2::t_c87d8847824a8c 56
+runtime/esutils/caller_context.go
+  s_4905ddc50a0da2::t_13cb14e5591054 30,36-37,39
+runtime/esutils/caller_context_test.go
+  s_4905ddc50a0da2::t_a446c59e486856 38,42,55,58,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a40dc7ff7647b9384338ca2e5c147302fdf860e0",
+  "prompts": {},
+  "sessions": {
+    "s_4905ddc50a0da2": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_4905ddc50a0da2",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}
