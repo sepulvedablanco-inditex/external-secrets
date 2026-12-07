@@ -1,0 +1,19 @@
+providers/v1/webhook/pkg/webhook/webhook_metadata_test.go
+  s_b5b16c9a581c44::t_70a07519a199f6 159-168,171-186,191-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9b6523c9606a6f145b972174263c66ff6360ac04",
+  "prompts": {},
+  "sessions": {
+    "s_b5b16c9a581c44": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_b5b16c9a581c44",
+        "model": "unknown"
+      },
+      "human_author": "Diego Sepúlveda Blanco <diegosb@inditex.com>"
+    }
+  }
+}
